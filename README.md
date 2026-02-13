@@ -62,6 +62,19 @@ Fase 1: Fundación del sistema. PHP 8.2, MVC propio, MySQL 8+, PDO.
 
 La carpeta `storage/` no debe ser accesible por URL (logs y futuros uploads).
 
+## Subir a GitHub
+
+1. Crear un repositorio nuevo en GitHub (sin README ni .gitignore).
+2. En la raíz del proyecto:
+   ```bash
+   git remote add origin https://github.com/TU_USUARIO/proyecto_Luna.git
+   git branch -M main
+   git push -u origin main
+   ```
+   O con SSH: `git@github.com:TU_USUARIO/proyecto_Luna.git`
+
+3. En GitHub: Settings → General → Default branch puede dejarse en `main` si renombraste la rama.
+
 ## Estructura
 
 - `public/`: document root; `index.php` es el front controller.
