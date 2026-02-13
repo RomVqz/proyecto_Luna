@@ -1,0 +1,4 @@
+# Deny direct access to storage (logs, uploads)
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
