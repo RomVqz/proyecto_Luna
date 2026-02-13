@@ -65,15 +65,16 @@ La carpeta `storage/` no debe ser accesible por URL (logs y futuros uploads).
 ## Subir a GitHub
 
 1. Crear un repositorio nuevo en GitHub (sin README ni .gitignore).
-2. En la raíz del proyecto:
+2. Configurar la URL del remoto (reemplaza `TU_USUARIO` por tu usuario de GitHub):
    ```bash
-   git remote add origin https://github.com/TU_USUARIO/proyecto_Luna.git
-   git branch -M main
+   git remote set-url origin https://github.com/TU_USUARIO/proyecto_Luna.git
+   ```
+   Si aun no tienes `origin`: `git remote add origin https://github.com/TU_USUARIO/proyecto_Luna.git`
+3. Subir la rama `main`:
+   ```bash
    git push -u origin main
    ```
-   O con SSH: `git@github.com:TU_USUARIO/proyecto_Luna.git`
-
-3. En GitHub: Settings → General → Default branch puede dejarse en `main` si renombraste la rama.
+   Con SSH: `git@github.com:TU_USUARIO/proyecto_Luna.git`
 
 ## Estructura
 
